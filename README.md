@@ -4,18 +4,18 @@
 
 ![G-Force 384](screenshot.png)
 
-A stereo bus compressor whose behaviour is a model fitted to published control-voltage measurements of a 1991 console bus compressor at 90 settings, not tuned by ear. Linked stereo feedback detection, two-capacitor AUTO release, native or 2x processing, and no hidden limiter or clipper: make-up is off, a loudness match or a peak maximizer.
+A stereo bus compressor whose behaviour is a model fitted to published control-voltage measurements of a 1991 console bus compressor at 90 settings, not tuned by ear. Linked stereo feedback detection, two-capacitor AUTO release, 0.36 ms latency, and no hidden limiter or clipper: make-up is off, a loudness match or a peak maximizer.
 
 This repository holds the releases only: the plugin is freeware and its source code is not public.
 
 ## Install
 
 - **Plugin Manager (Open MPC):** find G-Force 384 in the list (marked "Closed source") and install it.
-- **By hand:** download `g-force-384-1.1.2-mpc-sdk.zip` from [the latest release](https://github.com/cristobaldion/g-force-384-mpc/releases/latest), unzip it and copy the folder `Chris (Cristobal) Dion - VST - G-Force 384` into a `VST2 Plugins` folder on one of the MPC's drives.
+- **By hand:** download `g-force-384-1.2.0-mpc-sdk.zip` from [the latest release](https://github.com/cristobaldion/g-force-384-mpc/releases/latest), unzip it and copy the folder `Chris (Cristobal) Dion - VST - G-Force 384` into a `VST2 Plugins` folder on one of the MPC's drives.
 
 Needs MPC OS 3.10.1 or later, with Preferences > Enhancements (Beta) > Enable Enhancements and External Plugin Support turned on. Runs on the MPC X, MPC X SE, MPC Live, MPC Live II, MPC One, MPC One+, MPC Key 61, MPC Key 37, Force, MPC Live III and MPC XL (32-bit and 64-bit builds included).
 
-It also runs on the MPC Sample as Knob FX (firmware 1.4.0 or later; MIDI Config > Dev Enhancements (Beta) > Custom Plug-In Support), installed by hand through the MPC Sample's microSD card: knobs Thresh, Ratio, Gain; with Shift: Attack, Release, Quality.
+It also runs on the MPC Sample as Knob FX (firmware 1.4.0 or later; MIDI Config > Dev Enhancements (Beta) > Custom Plug-In Support), installed by hand through the MPC Sample's microSD card: knobs Thresh, Ratio, Gain; with Shift: Attack, Release, SC Filt.
 
 ## User guide
 
